@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seat Booking</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      background-color: gainsboro;
+      color: #000;
+      padding: 20px;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 15px;
+    }
+
+    .back {
+      font-size: 22px;
+      cursor: pointer;
+    }
+
+    .header-title {
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    /* Movie Info */
+    .movie-info {
+      margin-bottom: 20px;
+    }
+
+    .movie-info h2 {
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .movie-info p {
+      color: black;
+      font-size: 14px;
+    }
+
+    /* Date and Showtimes */
+    .showtime-section {
+      margin-top: 15px;
+      margin-bottom: 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .date {
+      font-weight: bold;
+      font-size: 15px;
+    }
+
+    .showtimes {
+      display: flex;
+      gap: 10px;
+    }
+
+    .showtime-btn {
+      border: 1px solid whitesmoke;
+      background-color: palevioletred;
+      padding: 5px 15px;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .showtime-btn:hover {
+      background-color: wheat;
+      color: red;
+    }
+
+    .ticket-count {
+      font-size: 14px;
+    }
+
+    /* Seat Section */
+    .seat-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-top: 20px;
+    }
+
+    .price-label {
+      font-size: 15px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .seat-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 5px 0;
+    }
+
+    .row-label {
+      width: 20px;
+      text-align: center;
+      font-weight: bold;
+      margin-right: 10px;
+    }
+
+    .seats {
+      display: flex;
+      gap: 6px;
+    }
+
+    .seat {
+      width: 25px;
+      height: 25px;
+      border: 1px solid red;
+      text-align: center;
+      line-height: 25px;
+      font-size: 13px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .seat:hover {
+      background-color: red;
+      color: red;
+    }
+
+    /* Screen Section */
+    .screen {
+      margin-top: 40px;
+      width: 80%;
+      height: 15px;
+      background: linear-gradient(to right, peru 10%, black 10%, grey 10%, gray 90%, peru 90%);
+      position: relative;
+    }
+
+    .screen-text {
+      margin-top: 8px;
+      font-size: 14px;
+      text-align: center;
+      color: palevioletred;
+    }
+
+    @media (max-width: 768px) {
+      .seat {
+        width: 22px;
+        height: 22px;
+        font-size: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="back">&#8592;</div>
+    <div class="header-title">Saiyaara</div>
+  </header>
+
+  <!-- Movie Info -->
+  <div class="movie-info">
+    <p>Cosmoplex Multiplex: Rajkot</p>
+  </div>
+
+  <!-- Date & Showtimes -->
+  <div class="showtime-section">
+    <div>
+      <div class="date">Sat, 26 Jul</div>
+      <div class="showtimes">
+        <button class="showtime-btn">07:00PM</button>
+        <button class="showtime-btn">07:35PM</button>
+        <button class="showtime-btn">08:00PM</button>
+      </div>
+    </div>
+    <div class="ticket-count">✏️ 2 Tickets</div>
+  </div>
+
+  <!-- Seat Layout -->
+  <div class="seat-container">
+    <div class="price-label">Rs. 350 CLUB</div>
+
+    <div class="seat-row"><span class="row-label">A</span>
+      <div class="seats">
+        <div class="seat">1</div>
+        <div class="seat">2</div>
+        <div class="seat">3</div>
+        <div class="seat">4</div>
+        <div class="seat">5</div>
+        <div class="seat">6</div>
+        <div class="seat">7</div>
+      </div>
+    </div>
+
+    <div class="seat-row"><span class="row-label">B</span>
+      <div class="seats">
+        <div class="seat">1</div>
+        <div class="seat">2</div>
+        <div class="seat">3</div>
+        <div class="seat">4</div>
+        <div style="width:30px;"></div>
+        <div class="seat">5</div>
+        <div class="seat">6</div>
+        <div class="seat">7</div>
+      </div>
+    </div>
+
+    <div class="seat-row"><span class="row-label">C</span>
+      <div class="seats">
+        <div class="seat">1</div>
+        <div class="seat">2</div>
+        <div class="seat">3</div>
+        <div class="seat">4</div>
+        <div style="width:30px;"></div>
+        <div class="seat">5</div>
+        <div class="seat">6</div>
+        <div class="seat">7</div>
+      </div>
+    </div>
+
+    <div class="seat-row"><span class="row-label">D</span>
+      <div class="seats">
+        <div class="seat">1</div>
+        <div class="seat">2</div>
+        <div class="seat">3</div>
+        <div class="seat">4</div>
+        <div style="width:30px;"></div>
+        <div class="seat">5</div>
+        <div class="seat">6</div>
+        <div class="seat">7</div>
+      </div>
+    </div>
+
+    <div class="seat-row"><span class="row-label">E</span>
+      <div class="seats">
+        <div class="seat">1</div>
+        <div class="seat">2</div>
+        <div class="seat">3</div>
+        <div class="seat">4</div>
+        <div style="width:30px;"></div>
+        <div class="seat">5</div>
+        <div class="seat">6</div>
+        <div class="seat">7</div>
+      </div>
+    </div>
+
+    <div class="seat-row"><span class="row-label">F</span>
+      <div class="seats">
+        <div class="seat">1</div>
+        <div class="seat">2</div>
+        <div class="seat">3</div>
+        <div class="seat">4</div>
+        <div style="width:30px;"></div>
+        <div class="seat">5</div>
+        <div class="seat">6</div>
+        <div class="seat">7</div>
+      </div>
+    </div>
+
+    <!-- Screen Section -->
+    <div class="screen"></div>
+    <div class="screen-text">All eyes this way please!</div>
+  </div>
+
+</body>
+</html>

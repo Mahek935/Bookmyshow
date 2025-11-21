@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Payment</title>
+
+    <style>
+        /* General Reset and Base Styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0; /* Light gray background for the overall page */
+        }
+
+        /* Main Container to Simulate the App Screen */
+        .payment-container {
+            max-width: 400px; /* Typical mobile screen width */
+            margin: 20px auto;
+            background-color: #ffffff;
+            border: 1px solid #ccc; /* Subtle border */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            position: relative; /* For absolute positioning of elements */
+            padding-bottom: 50px; /* Space for the figure caption */
+        }
+
+        /* Header/Top Bar Styling */
+        .header {
+            background-color: #e8e8e8; /* Light gray textured background (close to the image) */
+            padding: 15px 15px;
+            border-bottom: 1px solid #ddd;
+            display: flex;
+            align-items: center;
+            height: 40px;
+        }
+
+        .back-arrow {
+            font-size: 24px;
+            color: #333;
+            cursor: pointer;
+            line-height: 1;
+        }
+
+        /* Content Area Styling */
+        .content-area {
+            padding: 0 15px;
+        }
+
+        .section-title {
+            font-size: 1.2em;
+            font-weight: normal;
+            color: #333;
+            padding: 20px 0;
+            margin: 0;
+            background-color: #fff; /* White background behind the title text */
+            border-bottom: 1px solid #e8e8e8; /* Separator line below the header */
+        }
+
+        /* Payment Options Styling */
+        .payment-options {
+            margin-top: 10px;
+        }
+
+        .option-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0 0px 0; /* Space above text */
+            position: relative;
+        }
+
+        .payment-label {
+            font-size: 1em;
+            color: #333;
+        }
+
+        .option-divider {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            border: 0;
+            border-top: 1px solid #ccc; /* The thin separator line */
+            margin: 0;
+        }
+
+        /* Checkmark/Selection Styling for the Selected Row */
+        /* Note: We use the 'selected' class and JavaScript for a real app, 
+           but here we style the checkmark element directly for simplicity. */
+        .checkmark {
+            font-size: 1.2em;
+            color: white; /* Checkmark color */
+            background-color: #333; /* Dark background to match the wireframe checkmark */
+            border-radius: 50%;
+            width: 18px;
+            height: 18px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            margin-right: 5px; /* Spacing from the label */
+        }
+
+        /* Hide the standard radio input (it's not needed since we use the checkmark span) */
+        .radio-button {
+            display: none;
+        }
+
+        /* Amount Box Styling */
+        .amount-box-wrapper {
+            position: absolute;
+            bottom: 70px; /* Adjust to be above the figure caption */
+            right: 15px;
+        }
+
+        .amount-box {
+            background-color: #fff;
+            border: 1px solid #333; /* Darker border */
+            border-radius: 5px;
+            padding: 8px 12px;
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #333;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        }
+
+        .rupee-symbol {
+            font-size: 0.9em;
+            margin-right: 2px;
+        }
+
+        /* Figure Caption Styling */
+        .figure-caption {
+            position: absolute;
+            bottom: 15px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-style: italic;
+            color: #555;
+            font-size: 0.8em;
+            margin: 0;
+            width: 100%;
+            text-align: center;
+        }
+    </style>
+    </head>
+<body>
+    <div class="payment-container">
+        <header class="header">
+            <span class="back-arrow">&#9664;</span> </header>
+
+        <div class="content-area">
+            <h2 class="section-title">Amount Pay By</h2>
+            
+            <div class="payment-options">
+                <div class="option-row" id="upi-option">
+                    <label for="upi" class="payment-label">Pay by any UPI App</label>
+                    <span class="placeholder-circle"></span>
+                    <hr class="option-divider">
+                </div>
+
+                <div class="option-row selected" id="cc-option">
+                    <label for="credit-card" class="payment-label">Credit Card</label>
+                    <span class="checkmark">&#10003;</span>
+                    <hr class="option-divider">
+                </div>
+            </div>
+
+            <div class="amount-box-wrapper">
+                <div class="amount-box">
+                    <span class="rupee-symbol">₹</span> 994.96
+                </div>
+            </div>
+            
+        </div>
+        
+        <p class="figure-caption">figure2.4:Online payment</p>
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosmoplex Admin</title>
+
+    <style>
+        /* General Reset and Base Styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: whitesmoke; /* White background */
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+        }
+
+        /* Main Container to Simulate the App Screen Section */
+        .page-container {
+            max-width: 450px; /* Suitable width for a mobile/tablet admin view */
+            width: 100%;
+            background-color: white;
+            box-shadow: 0 0 10px grab(0, 0, 0, 0.05);
+            position: relative;
+            padding-bottom: 50px; /* Space for the figure caption */
+        }
+
+        /* Header/Top Bar Styling */
+        .header {
+            display: flex;
+            align-items: center;
+            padding: 20px 15px;
+            padding-top: 30px; /* More padding at the top */
+            border-bottom: 1px solid blue; /* The prominent black divider line */
+            position: relative;
+        }
+
+        .back-arrow {
+            font-size: 24px;
+            color: red;
+            cursor: pointer;
+            line-height: 1;
+            position: absolute;
+            left: 15px;
+            top: 35px; /* Align with the title text */
+        }
+
+        .multiplex-title {
+            font-size: 1.25em;
+            font-weight: bold;
+            color: burlywood;
+            margin: 0 auto; /* Center the title */
+            text-align: center;
+            width: 80%; /* Ensure it's centered relative to the container */
+        }
+
+        /* Content Area Styling */
+        .content-area {
+            padding: 40px 15px;
+            display: flex;
+            justify-content: center;
+            gap: 20px; /* Space between the two buttons */
+            flex-wrap: wrap; /* Allow wrapping if screen is too small */
+        }
+
+        /* Editable Button Styling */
+        .editable-button {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 15px;
+            border: 1px solid #333; /* The dark border around the button */
+            border-radius: 20px; /* Rounded corners for the button shape */
+            background-color: pink;
+            color: #333;
+            font-size: 1em;
+            font-weight: normal;
+            cursor: pointer;
+            box-shadow: none;
+            transition: all 0.2s;
+            min-width: 120px; /* Ensure buttons are wide enough */
+        }
+
+        .editable-button:hover {
+            box-shadow: 0 0 5px grab (0, 0, 0, 0.2);
+        }
+
+        .button-text {
+            margin-right: 10px;
+        }
+
+        .edit-icon {
+            /* Pencil/Edit Icon Unicode: U+270E */
+            font-size: 0.9em;
+            color: black;
+            margin-left: 5px;
+        }
+
+        /* Figure Caption Styling */
+        .figure-caption {
+            position: absolute;
+            bottom: 15px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-style: italic;
+            color: red;
+            font-size: 0.8em;
+            margin: 0;
+            width: 100%;
+            text-align: center;
+        }
+    </style>
+    </head>
+<body>
+    <div class="page-container">
+        <header class="header">
+            <span class="back-arrow">&#9664;</span> <h1 class="multiplex-title">Cosmoplex multiplex</h1>
+        </header>
+
+        <div class="content-area">
+            
+            <div class="editable-button" role="button" aria-label="Edit Movie Time">
+                <span class="button-text">10:45 PM</span>
+                <span class="edit-icon">&#9998;</span> 
+            </div>
+
+            <div class="editable-button" role="button" aria-label="Edit Ticket Count">
+                <span class="button-text">2 Tickets</span>
+                <span class="edit-icon">&#9998;</span> 
+            </div>
+            
+        </div>
+        
+        <p class="figure-caption">figure2.1: movie time</p>
+
+    </div>
+</body>
+</html>
